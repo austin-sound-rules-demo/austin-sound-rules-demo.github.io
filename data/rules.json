@@ -1,0 +1,82 @@
+{
+  "title": "Austin outdoor amplified sound rules (unofficial digest)",
+  "jurisdiction": "City of Austin, Texas",
+  "unofficial": "Unofficial digest made for StageClear. Not affiliated with or endorsed by the City of Austin. Quotes the public City Code; the official text and your venue's permit decide.",
+  "checked": "2026-12-21",
+  "sources": {
+    "code": { "label": "Austin City Code, Chapter 9-2 (Municode)", "url": "https://library.municode.com/tx/austin/codes/code_of_ordinances?nodeId=TIT9PRCO_CH9-2NOAMSO" },
+    "code_copy": { "label": "Chapter 9-2 print (Noise Pollution Clearinghouse copy, 2015)", "url": "https://nonoise.org/regulation/ordinance/Austin,%20Texas.pdf" },
+    "dsd2026": { "label": "Austin Development Services, Sound Enforcement by Ordinance (Feb 4, 2026)", "url": "https://services.austintexas.gov/edims/document.cfm?id=466807" },
+    "omv": { "label": "City of Austin, Outdoor Music Venue Permits", "url": "https://www.austintexas.gov/arts-culture/outdoor-music-venue-permits" },
+    "enforcement": { "label": "City of Austin, Noise and Amplified Sound Enforcement", "url": "https://www.austintexas.gov/development-services/noise-and-amplified-sound-enforcement" }
+  },
+  "measurement": {
+    "weighting": "A",
+    "point": "property line of the business",
+    "section": "§ 9-2-4; § 9-2-1(3); § 9-2-30(C)",
+    "quote": "A person may not operate sound equipment at a business that produces sound: (1) in excess of 85 decibels between 10:00 a.m. and 2:00 a.m., as measured at the property line of the business",
+    "source": "code_copy",
+    "note": "Decibel means A-weighted sound pressure level (§ 9-2-1(3)). Enforcement staff take a 15-second average at the property line (Development Services, Feb 2026)."
+  },
+  "earliest_start": { "time": "10:00", "section": "§ 9-2-4; § 9-2-30(A)", "source": "code_copy" },
+  "rules": [
+    {
+      "id": "cap_85",
+      "section": "§ 9-2-30(A)(1)",
+      "applies": { "use": ["music_venue", "restaurant"], "district": ["citywide"] },
+      "limit_dba": 85,
+      "ends": { "sun": "22:30", "mon": "22:30", "tue": "22:30", "wed": "22:30", "thu": "23:00", "fri": "24:00", "sat": "24:00" },
+      "quote": "Up to 85 dB between 10:00 a.m. and: 10:30 p.m. (Sun-Wed) · 11:00 p.m. (Thu) · 12:00 midnight (Fri, Sat, New Year's Eve)",
+      "source": "dsd2026"
+    },
+    {
+      "id": "sixth_warehouse",
+      "section": "§ 9-2-30(A)(2)",
+      "applies": { "use": ["music_venue", "restaurant"], "district": ["sixth_warehouse"] },
+      "limit_dba": 85,
+      "ends": { "sun": "26:00", "mon": "26:00", "tue": "26:00", "wed": "26:00", "thu": "26:00", "fri": "26:00", "sat": "26:00" },
+      "quote": "Up to 85 decibels at an outdoor music venue with an occupancy capacity of 600 or fewer people located in the Warehouse District or Sixth Street District, between 10:00 a.m. and 2:00 a.m.",
+      "source": "code_copy"
+    },
+    {
+      "id": "red_river",
+      "section": "§ 9-2-30 (Red River Cultural District)",
+      "applies": { "use": ["music_venue", "restaurant"], "district": ["red_river"] },
+      "limit_dba": 85,
+      "ends": { "sun": "22:30", "mon": "22:30", "tue": "22:30", "wed": "22:30", "thu": "24:00", "fri": "25:00", "sat": "25:00" },
+      "quote": "Red River Cultural District: Sun-Wed: 10:30 p.m. · Thu: 12:00 midnight · Fri/Sat/New Year's Eve: 1:00 a.m.",
+      "source": "dsd2026"
+    },
+    {
+      "id": "restaurant_70",
+      "section": "§ 9-2-30(B)(1)",
+      "applies": { "use": ["restaurant"] },
+      "limit_dba": 70,
+      "quote": "limited to 70 decibels if the venue is associated with a restaurant (general) use",
+      "source": "code_copy"
+    },
+    {
+      "id": "residential_100_600",
+      "section": "§ 9-2-14(C)(1)",
+      "applies": { "residential": ["100_600"] },
+      "ends": { "sun": "20:00", "mon": "20:00", "tue": "20:00", "wed": "20:00", "thu": "20:00", "fri": "22:00", "sat": "22:00" },
+      "quote": "beyond 100 feet but within 600 feet of property that is zoned and used as residential, between: (a) 10:00 a.m. and 8:00 p.m. on Sunday through Thursday; (b) 10:00 a.m. and 10:00 p.m. on Friday or Saturday",
+      "note": "Can be extended to 10 p.m. Sun-Thu and midnight Fri/Sat based on agreements with neighbors and neighborhood organizations (§ 9-2-14(C)(1)(c)); your permit shows if it was.",
+      "source": "code_copy"
+    },
+    {
+      "id": "residential_under_100",
+      "section": "§ 9-2-14(B)",
+      "applies": { "residential": ["under_100"] },
+      "prohibited": true,
+      "quote": "The accountable official may not issue a permit for use of sound equipment within 100 feet of property zoned and used as residential",
+      "source": "code_copy"
+    }
+  ],
+  "related": [
+    { "section": "§ 9-2-5(C)", "quote": "A person may not use sound equipment audible beyond the property line of a residence in a residential area that produces sound in excess of 75 decibels.", "source": "code_copy", "note": "Applies to sound equipment at a residence in a residential area, not to a venue." },
+    { "section": "§ 9-2-30(A)", "quote": "Unless a more restrictive decibel limit is required by a temporary event impact plan, a condition on an outdoor music venue permit, or by another provision of this code", "source": "code_copy", "note": "A venue's own permit can be stricter than these limits. The stricter value wins." },
+    { "section": "§ 9-2-3(D)", "quote": "chargeable as a Class C misdemeanor by a fine upon conviction not to exceed $500", "source": "code_copy" }
+  ],
+  "not_modelled": ["spring festival season (§ 9-2-30(A)(3))", "New Year's Eve", "dBC limits (set per permit, no citywide number)", "Commercial Recreation district limits (§ 25-2-583)", "temporary event impact plans"]
+}

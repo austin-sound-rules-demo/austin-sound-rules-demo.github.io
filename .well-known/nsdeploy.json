@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "austin_sound_rules",
+      "front_man": "austin_sound_rules_assistant",
+      "aliases": [
+        "austin_sound_rules",
+        "austin_sound_rules_assistant"
+      ],
+      "url": "austin_sound_rules"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

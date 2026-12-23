@@ -1,0 +1,9 @@
+:root { --brand: #1e293b; --brand-fg: #f8fafc; --accent: #1d4ed8; }
+.lookup { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: end; }
+.lookup label { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; min-width: 0; }
+.big { font-size: 2rem; font-weight: 800; margin: 8px 0; }
+.rules { list-style: none; padding: 0; display: grid; gap: 14px; }
+.rules li { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.applied { padding-left: 18px; } .applied li { margin: 8px 0; }
+#agent-app { --ns-primary: #1e3a8a; --ns-accent: #1e3a8a; }
+@media (max-width: 760px) { .lookup { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

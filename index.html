@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Austin Sound Rules — unofficial digest of City Code Chapter 9-2</title>
+<link rel="agent-manifest" href="agent-manifest.json">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="assistant.css">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="brandmark" href="./">Austin Sound Rules</a><span class="tag">Outdoor amplified sound, Chapter 9-2</span>
+  <span class="pill">Unofficial digest</span>
+</div></header>
+<main class="wrap">
+  <h1>How loud, and until when, can an outdoor show in Austin play?</h1>
+  <p class="lede">The limits and cut-off times in Austin City Code Chapter 9-2, quoted with their section numbers and links, plus a lookup that applies them to one show.</p>
+  <p id="unofficial" class="synthetic"></p>
+  <div class="grid">
+    <section class="card">
+      <h2>Look up one show</h2>
+      <form id="lookup" class="lookup">
+        <label>Weekday<select name="weekday"><option value="fri">Friday</option><option value="sat">Saturday</option><option value="sun">Sunday</option><option value="mon">Monday</option><option value="tue">Tuesday</option><option value="wed">Wednesday</option><option value="thu">Thursday</option></select></label>
+        <label>Use<select name="use"><option value="music_venue">Outdoor music venue</option><option value="restaurant">Restaurant use</option></select></label>
+        <label>District<select name="district"><option value="citywide">Citywide</option><option value="sixth_warehouse">Sixth St / Warehouse (≤600 people)</option><option value="red_river">Red River Cultural District</option></select></label>
+        <label>Homes nearby<select name="residential"><option value="100_600">100–600 ft</option><option value="over_600">Over 600 ft</option><option value="under_100">Under 100 ft</option></select></label>
+        <label>Start (optional)<input name="start" placeholder="20:00" inputmode="numeric" maxlength="5"></label>
+        <label>End (optional)<input name="end" placeholder="23:30" inputmode="numeric" maxlength="5"></label>
+        <button type="submit">Check</button>
+      </form>
+      <div id="result" role="status" aria-live="polite"></div>
+    </section>
+    <section class="card"><h2>Where sound is measured</h2><div id="measure"></div></section>
+    <section><h2>The rules, quoted</h2><ul id="rules" class="rules"></ul><p id="notmodelled" class="small muted"></p></section>
+    <section class="card"><h2>Sources</h2><ul id="sources"></ul><p class="small muted">Checked <span id="checked"></span>. Municode is the official text; where the 2015 copy and the City's February 2026 slides differ, this digest follows the 2026 slides.</p></section>
+  </div>
+  <section class="assistant" id="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Ask about Austin's sound rules</h2>
+    <p>Give the weekday, the kind of venue, the district and how far the nearest homes are. The assistant answers from the quoted table above.</p>
+    <p class="assistant-note">Your messages go to the AI provider you choose in the settings below, with your own key. Tip: a fast model such as Gemini <code>models/gemini-3.5-flash-lite</code> works well.</p>
+    <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+    <div id="agent-app"><div data-ns-slot="header"></div><div class="assistant-panels"><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div></div><div data-ns-slot="settings"></div></div>
+  </section>
+</main>
+<footer class="wrap">
+  <p>Not affiliated with or endorsed by the City of Austin. Not legal advice. The official City Code and your venue's permit decide.</p>
+  <p>Agent files: <a href="agent-manifest.json">agent-manifest.json</a> · <a href="austin_sound_rules.network.json">austin_sound_rules.network.json</a> · <a href="data/rules.json">data/rules.json</a> · Used by <a href="https://namduong-dev1809.github.io/stageclear/">StageClear</a>.</p>
+</footer>
+</body>
+</html>

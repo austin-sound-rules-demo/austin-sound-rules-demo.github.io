@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "austin_sound_rules"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}
